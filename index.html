@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>کافه‌بار | فروشگاه تخصصی قهوه و تجهیزات</title>
+<meta name="claude:search" content="نمونهٔ فروشگاه اینترنتی فارسی برای قهوهٔ تخصصی و تجهیزات دم‌آوری با انیمیشن ورودی، فیلتر درجهٔ رست برای دانه‌ها، سبد خرید، ثبت‌نام و ورود کاربر، ثبت سفارش و پنل مدیریت برای دیدن سفارش‌ها و کاربران. مشابه Onyx یا Blue Bottle.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="intro" id="intro" aria-label="خوش آمدید">
+<div class="half top"></div><div class="half bot"></div>
+<div class="stage">
+<svg class="cup" viewBox="0 0 240 230" aria-hidden="true">
+<defs><clipPath id="cupClip"><path d="M44 70H176L164 172Q162 194 140 194H80Q58 194 56 172Z"/></clipPath></defs>
+<g clip-path="url(#cupClip)"><g class="liquid"><path class="wave" d="M-60 200q30-10 60 0t60 0t60 0t60 0t60 0t60 0t60 0v160h-420z"/></g></g>
+<path class="rim" d="M44 70H176L164 172Q162 194 140 194H80Q58 194 56 172Z"/>
+<path class="rim" d="M175 88H194Q218 88 218 112Q218 138 192 140L168 140"/>
+<ellipse class="rim" cx="110" cy="202" rx="88" ry="8"/>
+<path class="steam s1" d="M86 56q-12-14 0-26t0-26"/><path class="steam s2" d="M110 52q-12-14 0-26t0-26"/><path class="steam s3" d="M134 56q-12-14 0-26t0-26"/>
+</svg>
+<h1>کافه‌بار</h1>
+<p id="introMsg">در حال دم‌آوری…</p>
+<b id="introPct">۰٪</b>
+<button id="enter" class="intro-btn">ورود به فروشگاه</button>
+</div>
+</div>
+
+<header class="top"><div class="wrap bar">
+<div class="logo"><img src="images/logo.svg" alt="" width="30" height="30">کافه‌بار</div>
+<div class="acts">
+<span id="who" class="acts"></span>
+<button class="cartbtn" id="openCart" aria-label="باز کردن سبد خرید">سبد خرید<b id="count">۰</b></button>
+</div>
+</div></header>
+
+<main class="wrap">
+<div id="shopView">
+<section class="hero">
+<h1>قهوه را از رستِ مناسبش شروع کن</h1>
+<p>دانهٔ تازه‌رست و تجهیزات دم‌آوری برای خانه و کافه. در دستهٔ «دانهٔ قهوه» می‌توانید بر اساس درجهٔ رست انتخاب کنید.</p>
+<button class="cta" id="goBeans">دیدن دانه‌های قهوه</button>
+</section>
+
+<div class="tools" id="tools">
+<div class="tabs" id="tabs" role="group" aria-label="دسته‌بندی"></div>
+<select class="sort" id="sort" aria-label="مرتب‌سازی">
+<option value="def">پیش‌فرض</option><option value="asc">ارزان‌ترین</option><option value="desc">گران‌ترین</option>
+</select>
+</div>
+
+<div class="roast" id="roast" hidden>
+<div class="scale" id="scale" role="group" aria-label="درجهٔ رست"></div>
+<p class="hint">درجهٔ رست را انتخاب کنید. برای حذف فیلتر، دوباره روی همان درجه بزنید.</p>
+</div>
+
+<div class="grid" id="grid"></div>
+</div>
+
+<section id="adminView" hidden></section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سبد خرید">
+<h2>سبد خرید <button id="closeCart" aria-label="بستن">×</button></h2>
+<div class="lines" id="lines"></div>
+<div class="ship" id="ship"></div>
+<div class="total"><span>جمع کل</span><span id="sum">۰</span></div>
+<button class="pay" id="pay">ادامهٔ خرید</button>
+<p class="note" id="note"></p>
+</aside>
+
+<dialog id="dlg" aria-label="حساب کاربری و ثبت سفارش"></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
